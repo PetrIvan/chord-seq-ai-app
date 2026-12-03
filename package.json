@@ -26,7 +26,7 @@
       "glob": "^14.0.4"
     },
     "@typescript-eslint/typescript-estree": {
-      "minimatch": "^11.0.5"
+      "minimatch": "^11.0.8"
     },
     "baseline-browser-mapping": "^2.11.0",
     "browserslist": "^4.28.7",
